@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking - Al-Baqawi Travel Company</title>
+</head>
+<body>
+  <header>
+    <h1>Al-Baqawi Travel Company</h1>
+        <img src="images/logo.jpg" alt="Company Logo" height="100" width="100">
+
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="destinations.html">Destinations</a> |
+      <a href="tour-packages.html">Tour Packages</a> |
+      <a href="booking.html">Booking</a> |
+      <a href="about.html">About Us</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+<section id="booking">
+  <h2>Booking Form</h2>
+  <form action="#" method="">
+    <!-- Personal Information -->
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone"><br><br>
+    </fieldset>
+
+    <!-- Travel Dates -->
+    <fieldset>
+      <legend>Travel Dates</legend>
+      <label for="start-date">Start Date:</label>
+      <input type="date" id="start-date" name="start-date" required><br><br>
+
+      <label for="end-date">End Date:</label>
+      <input type="date" id="end-date" name="end-date" required>
+    </fieldset>
+
+    <!-- Tour Options -->
+    <fieldset>
+      <legend>Tour Options</legend>
+      <label for="destination">Destination:</label>
+      <select id="destination" name="destination">
+        <option value="jerusalem">Jerusalem</option>
+        <option value="bethlehem">Bethlehem</option>
+        <option value="hebron">Hebron</option>
+         <option value="jericho">jericho</option>
+        <option value="Baqa">Baqa Al sharquia</option>
+      </select><br><br>
+
+      <label for="travelers">Number of Travelers:</label>
+      <select id="travelers" name="travelers">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5+">5+</option>
+      </select><br><br>
+
+      <p>Tour Type:</p>
+      <input type="radio" id="group" name="tour-type" value="group" checked>
+      <label for="group">Group Tour</label>
+      <input type="radio" id="private" name="tour-type" value="private">
+      <label for="private">Private Tour</label>
+      <input type="radio" id="custom" name="tour-type" value="custom">
+      <label for="custom">Custom Tour</label><br><br>
+
+      <p>Additional Services:</p>
+      <input type="checkbox" id="hotel" name="services" value="hotel">
+      <label for="hotel">Hotel Booking</label>
+      <input type="checkbox" id="guide" name="services" value="guide">
+      <label for="guide">Tour Guide</label>
+      <input type="checkbox" id="transport" name="services" value="transport">
+      <label for="transport">Transportation</label>
+      <input type="checkbox" id="meals" name="services" value="meals">
+      <label for="meals">Meals</label><br><br>
+
+      <label for="comments">Special Requests / Comments:</label><br>
+      <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+    </fieldset>
+
+    <br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</section>
+   </main>
+
+  <footer>
+    <p>Contact: info@albaqawitravel.com | +970 599 513 872</p>
+    <p>&copy; 2025 Al-Baqawi Travel Company</p>
+  </footer>
+
+</body>
+</html>
